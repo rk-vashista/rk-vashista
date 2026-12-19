@@ -26,14 +26,16 @@ I'm an AI & ML engineering graduate (B.E.) and I work on AI-powered web products
 
 ## Selected work
 
+**[DocSync](https://github.com/rk-vashista/docsync)** keeps documentation in step with code. A GitHub Action and CLI ([`docsync-ai`](https://pypi.org/project/docsync-ai/), [Marketplace](https://github.com/marketplace/actions/docsync-action)) that finds docs a pull request made wrong, opens a fix PR for simple high-confidence cases, and flags the rest for a human. Works with Anthropic, OpenAI, OpenRouter, Ollama or any OpenAI-compatible endpoint. On a small synthetic benchmark (22 cases, one run), model verification raised precision from 73% to 100% at full recall. Python, httpx, Docker, GitHub Actions.
+
+**Earlier projects**
+
 - **[pitch](https://github.com/rk-vashista/pitch)**: multi-agent analysis of pitch decks
 - **[writer](https://github.com/rk-vashista/writer)**: multi-agent content generation
 - **[GestureBind](https://github.com/rk-vashista/guess)**: hand-gesture desktop control
 - **[UNet](https://github.com/rk-vashista/UNet)**: biomedical image segmentation
 
 ## More work
-
-**[DocSync](https://github.com/rk-vashista/docsync)** keeps documentation in step with code. A GitHub Action and CLI ([`docsync-ai`](https://pypi.org/project/docsync-ai/), [Marketplace](https://github.com/marketplace/actions/docsync-action)) that finds docs a pull request made wrong, opens a fix PR for simple high-confidence cases, and flags the rest for a human. Works with Anthropic, OpenAI, OpenRouter, Ollama or any OpenAI-compatible endpoint. On a small synthetic benchmark (22 cases, one run), model verification raised precision from 73% to 100% at full recall. Python, httpx, Docker, GitHub Actions.
 
 **[EpisodicRAG](https://github.com/rk-vashista/episodic-rag)**: retrieval that scores results on three signals: semantic similarity (pgvector), recency and context continuity, with weights adjustable at query time and the score breakdown shown for every result. FastAPI, PostgreSQL, a D3 knowledge graph.
 
