@@ -26,6 +26,8 @@ I'm an AI & ML engineering graduate (B.E.) and I work on AI-powered web products
 
 ## Selected work
 
+**[Pitcrew](https://github.com/rk-vashista/pitcrew)** is a hands-free, fully offline voice assistant for drivers (Android, Kotlin, open source). It is built to read messages aloud, reply by voice after a read-back, answer or decline calls and control music, with speech recognition, the wake phrase and the voice all running on the phone (sherpa-onnx, llama.cpp). I measured each model choice on a 509-command test set and replaced the small-LLM command router with plain rules after the numbers favoured them.
+
 **[DocSync](https://github.com/rk-vashista/docsync)** keeps documentation in step with code. A GitHub Action and CLI ([`docsync-ai`](https://pypi.org/project/docsync-ai/), [Marketplace](https://github.com/marketplace/actions/docsync-action)) that finds docs a pull request made wrong, opens a fix PR for simple high-confidence cases, and flags the rest for a human. Works with Anthropic, OpenAI, OpenRouter, Ollama or any OpenAI-compatible endpoint. On a small synthetic benchmark (22 cases, one run), model verification raised precision from 73% to 100% at full recall. Python, httpx, Docker, GitHub Actions.
 
 **Earlier projects**
@@ -47,7 +49,8 @@ I'm an AI & ML engineering graduate (B.E.) and I work on AI-powered web products
 
 - **Frontend:** Svelte 5, SvelteKit, TypeScript, Tailwind
 - **Backend:** PostgreSQL (Drizzle, row-level security), FastAPI, Node.js, SQLite and D1
-- **AI:** LLM APIs, RAG and hybrid search, MCP, evaluation harnesses, voice (LiveKit, Deepgram), WhatsApp Cloud API
+- **AI:** LLM APIs, on-device models, RAG and hybrid search, MCP, evaluation harnesses, voice (LiveKit, Deepgram), WhatsApp Cloud API
+- **Mobile:** Kotlin, Android, sherpa-onnx, llama.cpp
 - **Infra:** Cloudflare Workers and R2, Docker, GitHub Actions, Google Cloud Run
 
 ---
